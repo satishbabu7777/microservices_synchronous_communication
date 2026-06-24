@@ -1,4 +1,4 @@
-package com.ecommerce.orderservice.dto;
+package com.ecommerce.orderservice.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
